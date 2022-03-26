@@ -1,5 +1,3 @@
-# Environment variables
-
 All of the environment variables used by OpenPipe are prefixed with OPENPIPE, so that one can easily inspect them by doing something like:
 
 ```bash
