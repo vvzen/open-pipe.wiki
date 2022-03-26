@@ -6,7 +6,7 @@ $ env | grep OPENPIPE
 
 ### OPENPIPE_LOG
 
-By default, it's not set. Set it to "DEBUG" to enable additional debugging. Set it to something like DEBUG %(asctime)s-%(filename)s: to specify a custom string for the logging formatter used by OpenPipe.
+By default, it's not set. Set it to `DEBUG` to enable additional debugging. Set it to something like `DEBUG %(asctime)s-%(filename)s:` to specify a custom string for the logging formatter used by OpenPipe.
 
 ### OPENPIPE_CONFIG_PATH
 
